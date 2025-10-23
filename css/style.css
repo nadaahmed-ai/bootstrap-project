@@ -1,0 +1,281 @@
+body {
+    background-color: #f5f5f5;
+}
+
+nav{
+    background-color: rgb(4,4,4);
+    color: white;
+}
+.nav-item .active,
+.nav-item:hover {
+    border-bottom: 3px solid #fff !important;
+}
+.navbar-brand,
+.nav-item .nav-link {
+    color: #ffffff !important;}
+
+header{
+    background-image: url(../images/hero-bg.jpg);
+    background-size: cover;
+    background-position: center top;
+}
+.layer{
+    top: 0px;
+    background-color: rgba(0, 0, 0, 0.5);
+     color: white;
+}
+.header-caption h2{
+    font-size: 72px;
+}
+
+/* about */
+.aboutme-text h5{
+    font-size: 32px;
+    font-weight: 400;
+    color: #1e1e1e;
+    font-family: "Roboto", sans-serif;
+}
+.about-info span {
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    color: #1e1e1e;
+}
+.aboutme-text p {
+    font-family: "Roboto", sans-serif;
+    font-weight: 300;
+    color: #4e4e4e;
+    line-height: 2rem;
+}
+.aboutme-text h5::after {
+    content: "";
+    width: 90px;
+    height: 4px;
+    background-color: #0078ff;
+    position: absolute;
+    top: 45px;
+    left: 0;
+}
+.progress{
+    width: 400px;
+}
+.aboutme {
+    background-color: #fff;
+    width: 80%;
+    margin: auto;
+}
+/* services */
+.services h3 ,.portofilo h3 ,.blog h3 {
+    font-family:"Roboto", sans-serif; 
+    font-size: 48px;
+    font-weight: 700;
+    color: #4e4e4e;
+}
+
+.services h3::after ,
+.portofilo h3::after,
+.blog h3::after{
+    content:"";
+    width:40px;
+    height:4px;
+    background-color: #0078ff;
+    position:absolute;
+    top:100px;
+    left:48%;
+}
+.fa-briefcase, .fa-chart-simple, .fa-list, .fa-binoculars, .fa-sun, .fa-calendar-week {
+    font-size: 40px;
+    position: relative;
+    top: 30px;
+ 
+}
+.ico-circle {
+    height: 100px;
+    width: 100px;
+    font-size: 2rem;
+    border-radius: 50%;
+    line-height: 1.55;
+    margin: 0 auto;
+    text-align: center;
+    box-shadow: 0 0 0 10px #0078ff;
+    transition: background-color 1s, box-shadow 1s;
+}
+.ico-circle:hover{
+    box-shadow: 0 0 0 10px #6dbfb8;
+    background-color:  #0078ff;
+}
+.back-img{
+    background-image: url(../images/counters-bg.jpg);
+    height: 400px;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center center;
+    position: relative;
+    padding: 8rem;
+}
+.stacis-layer,.feedback-layer{
+    position: absolute;
+    top: 0;
+    left: 0px;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    opacity: 0.7;
+    background-color: #0078ff;
+}
+.ico-statics i{
+    width: 100px;
+    height: 100px;
+    border: 10px solid #cde1f8;
+    border-radius: 50%;
+    font-size: 3rem;
+    color: #ffffff;
+    line-height: 1.55;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+    top: 0px;
+}
+.stacis-text .p-ico ,
+.stacis-text .pp-ico  {
+    margin-top: 10px;
+    font-size: 32px;
+    font-weight: 400;
+    color: #ffffff;
+    text-align: center;
+}
+.stacis-text .pp-ico{
+    font-size: 16px;
+}
+.counter-ico{
+    text-align: center;
+}
+
+/* portofolio */
+.fa-plus {
+    border: 2px solid #0078ff;
+    border-radius: 50%;
+    font-size: 30px;
+    background-color: #ffffff;
+    color: #0078ff;
+    position: absolute;
+    right: 70px;
+    top: 20px;
+    padding: 5px;
+}
+.protfilo-caption h5{
+    margin: 20px 0px;
+}
+.scale {
+    overflow: hidden;
+}
+.scale img {
+    width: 100%;
+    transition: 0.5s all ease-in-out;
+}
+.scale:hover img{
+    transform: scale(1.3);
+}
+
+.feedback{
+    background-image: url(../images/overlay-bg.jpg);
+    background-size: cover;
+    background-position: center center;
+    position: relative;
+}
+.feedback-caption .p-feed ,.feedback-caption .p-feed-two{
+    font-size: 20px;
+    font-weight: 600;
+    color: #ffffff;
+    text-align: center;
+}
+.carousel-indicators button {
+    width: 10px !important;
+    height: 10px !important;
+    border-radius: 50% !important;
+}
+.carousel-indicators{
+    bottom: -50px;
+}
+/* blog */
+element.style {
+    width: 18rem;
+}
+.blog-item img{
+width: 30px;
+height: 30px;
+}
+.right {
+    position: absolute;
+    right: 0px;
+    top: -30px;
+    color: #4e4e4e;
+}
+.blog-item{
+padding: 10px;
+}
+.card-body h5:hover{
+color: #0078ff;
+}
+
+/* form */
+.contact {
+    background-image: url(../images/overlay-bg.jpg);
+    background-size: cover;
+    background-position: center center;
+}
+.contact-layer {
+    background-color: rgba(0, 120, 255, 0.5);
+    top: 0;
+    left: 0px;
+    padding: 0;
+    height: 100vh;
+    width: 100%;}
+
+.contact-color {
+    padding: 1.25rem;
+    position: relative;
+    background-color: #fff;
+    margin: 3rem;
+    z-index: 2;
+    box-shadow: 0 1px 1px 0 rgb(0 0 0 / 6%), 0 2px 5px 0 rgb(0 0 0 / 20%);
+}
+.line {
+    width: 100px;
+    height: 4px;
+    background-color: #0078ff;
+    margin: 10px 0px;
+}
+.contact-caption p {
+    font-size: 20px;
+    font-weight: 300;
+    color: #4e4e4e;
+    padding-top: 20px;
+    line-height: 2rem;
+}
+.contact-info i {
+    color: #0078ff;
+    font-size: 16px;
+    padding: 10px 20px;
+}
+.btn-submit {
+    text-align: center;
+    border: 3px solid #0078ff;
+    width: 200px;
+    height: 70px;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 50rem;
+    margin-left: 50px;
+}
+.btn-primary:hover {
+    color: #fff;
+    background-color: #0b5ed7;
+    border-color: #0a58ca;
+}
+
+footer{
+    background-color: #6dbfb8;
+    color: white;
+}
